@@ -31,12 +31,12 @@ outputs/
   images/                       # extracted frames
   colmap/                       # database + sparse model + TXT export
   pointcloud_transformed_meters.ply
-scripts/
-  0_extract_frames.py
-  2_visualize_scene.py
-  3_transform_object.py
-  4_validate_scale.py
-1_run_colmap.py                 # COLMAP SfM pipeline (CLI)
+
+0_extract_frames.py
+2_visualize_scene.py
+3_transform_object.py
+4_validate_scale.py
+1_run_colmap.py                
 ```
 
 ---
